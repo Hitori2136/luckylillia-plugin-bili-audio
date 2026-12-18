@@ -1,0 +1,24 @@
+{
+  "name": "luckylillia-plugin-bili-audio",
+  "version": "0.1.0",
+  "description": "无需 B 站登录，发送 BV 号即可提取视频音频并发送 QQ 语音，支持多 P 和时间范围。",
+  "author": "Hitori2136",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "engines": { "node": ">=22.15.0" },
+  "files": ["index.js", "lib", "logo.png", "README.md", "CHANGELOG.md", "LICENSE"],
+  "peerDependencies": {
+    "@luckylillia-dev/plugin-sdk": "^1.1.0",
+    "@luckylillia-dev/plugin-ffmpeg": "^1.1.0"
+  },
+  "llbot": {
+    "title": "B站音频提取",
+    "description": "无需 B 站登录，发送 BV 号即可提取视频音频并发送 QQ 语音，支持多 P 和时间范围。",
+    "category": "tool",
+    "icon": "logo.png",
+    "details": "README.md",
+    "dependencies": { "@luckylillia-dev/plugin-ffmpeg": "^1.1.0" },
+    "service": { "required": ["bots", "commands", "http", "ffmpeg", "timer"] }
+  }
+}
